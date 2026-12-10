@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+logs/
+weights/
+CLAUDE.md
+estado.txt
+Prompt1.md
+prompt1.md
+prompt.md
+Metodos de mejora.md
+iniciar.md
+models/*
+!models/scorpion_ppo_model.zip
